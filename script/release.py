@@ -354,7 +354,7 @@ def run(args):
             manifest = {
                 "format": 1, "kind": "etcqlite-development-package", "version": chosen,
                 "platform": target, "source_commit": source, "source_dirty": plan["source_dirty"],
-                "repository": "mbianchidev/etcqlite", "signing": "unsigned-development", "files": {},
+                "repository": "synctune-open/etcqlite", "signing": "unsigned-development", "files": {},
             }
             install.verify_binaries(payload, manifest)
             name = f"etcqlite-{chosen}-{target}-{source[:12]}-{uuid.uuid4().hex[:8]}.tar.gz"

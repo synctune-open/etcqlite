@@ -4,7 +4,7 @@ Status: Etcqlite-owned API/inspection contracts and separately approved
 integration worktrees are implemented experimentally.
 [mbianchidev/porto#191](https://github.com/mbianchidev/porto/pull/191) adds native
 lifecycle and new-k3s selection;
-[mbianchidev/sql-not-so-lite#75](https://github.com/mbianchidev/sql-not-so-lite/pull/75)
+[synctune-open/sql-not-so-lite#75](https://github.com/synctune-open/sql-not-so-lite/pull/75)
 adds opt-in catalog/inspector projections and protected-store exclusion.
 Both integration PRs were merged on 2026-11-07 after their existing CI passed.
 This does not establish production or complete k3s qualification.

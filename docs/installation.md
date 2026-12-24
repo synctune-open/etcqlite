@@ -14,7 +14,7 @@ Python 3.12 or later is needed for packaging/installing local development
 archives, not for running the installed native binaries.
 
 ```sh
-git clone https://github.com/mbianchidev/etcqlite.git
+git clone https://github.com/synctune-open/etcqlite.git
 cd etcqlite
 make build
 target/release/etcqlite --version

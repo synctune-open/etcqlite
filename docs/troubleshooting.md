@@ -24,5 +24,5 @@ Private vulnerability reports follow [SECURITY.md](../SECURITY.md).
 
 For non-security bugs, report the exact command, platform/architecture, source
 commit, expected/observed behavior and a minimal synthetic fixture through the
-[issue chooser](https://github.com/mbianchidev/etcqlite/issues/new/choose).
+[issue chooser](https://github.com/synctune-open/etcqlite/issues/new/choose).
 No support turnaround time or production compatibility is promised.

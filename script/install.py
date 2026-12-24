@@ -30,6 +30,8 @@ VERSION = re.compile(
     r"(?:\+([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?"
 )
 BINARIES = ("bin/etcqlite", "bin/etcqlite-snapshot")
+# Packages built before the repository moved name its previous owner.
+REPOSITORIES = ("synctune-open/etcqlite", "mbianchidev/etcqlite")
 MARKER = {"format": 1, "kind": "etcqlite-private-prefix"}
 
 
@@ -196,7 +198,7 @@ def validate_manifest(manifest):
         raise ValueError("package platform or signing profile does not match this installer")
     if type(manifest["source_dirty"]) is not bool or not isinstance(manifest["source_commit"], str) or re.fullmatch(r"[0-9a-f]{40}", manifest["source_commit"]) is None:
         raise ValueError("invalid package source identity")
-    if manifest["repository"] != "mbianchidev/etcqlite":
+    if manifest["repository"] not in REPOSITORIES:
         raise ValueError("package is not from the intended repository")
     files = manifest["files"]
     if not isinstance(files, dict) or not set(BINARIES).issubset(files) or not 2 <= len(files) <= 2048:

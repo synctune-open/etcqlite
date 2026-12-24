@@ -17,7 +17,7 @@ published or supported production releases.
 ## Private reports
 
 Email **security@mb-consulting.dev**, or use GitHub
-[private vulnerability reporting](https://github.com/mbianchidev/etcqlite/security/advisories/new)
+[private vulnerability reporting](https://github.com/synctune-open/etcqlite/security/advisories/new)
 (**Security > Report a vulnerability**). Do not put vulnerabilities or exploit
 details in public issues, PRs or discussions.
 

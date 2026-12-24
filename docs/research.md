@@ -69,8 +69,8 @@ sync setting is not the desired durability configuration.
   opt-in SQLite discovery and `sqnsl scan`.
 - [Porto Kubernetes provisioning](https://github.com/mbianchidev/porto/blob/main/internal/kubernetes/provision.go):
   k3s/k0s provisioning boundaries.
-- [sql-not-so-lite architecture](https://github.com/mbianchidev/sql-not-so-lite/blob/main/docs/development.md)
-  and [replication limits](https://github.com/mbianchidev/sql-not-so-lite/blob/main/docs/usage.md):
+- [sql-not-so-lite architecture](https://github.com/synctune-open/sql-not-so-lite/blob/main/docs/development.md)
+  and [replication limits](https://github.com/synctune-open/sql-not-so-lite/blob/main/docs/usage.md):
   local table-level polling, read-only discovered sources and snapshot limits.
 - [K3s datastore documentation](https://docs.k3s.io/datastore):
   default single-server SQLite and external datastore configuration.
