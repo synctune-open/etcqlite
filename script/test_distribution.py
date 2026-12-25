@@ -39,7 +39,7 @@ class DistributionTests(unittest.TestCase):
         manifest = {
             "format": 1, "kind": "etcqlite-development-package", "version": version,
             "platform": target, "source_commit": "a" * 40, "source_dirty": False,
-            "repository": "mbianchidev/etcqlite", "signing": "unsigned-development", "files": {},
+            "repository": "synctune-open/etcqlite", "signing": "unsigned-development", "files": {},
         }
         archive = self.root / f"package-{payload.name}.tar.gz"
         release.write_package(payload, archive, manifest)
@@ -254,6 +254,12 @@ class DistributionTests(unittest.TestCase):
         invalid.write_bytes(b"not executable")
         with self.assertRaisesRegex(ValueError, "corrupt native executable"):
             install.executable_platform(invalid)
+        manifest["repository"] = "mbianchidev/etcqlite"
+        self.assertEqual(install.validate_manifest(manifest), manifest)
+        manifest["repository"] = "example/etcqlite"
+        with self.assertRaisesRegex(ValueError, "intended repository"):
+            install.validate_manifest(manifest)
+        manifest["repository"] = "synctune-open/etcqlite"
         manifest["source_dirty"] = "false"
         with self.assertRaises(ValueError):
             install.validate_manifest(manifest)

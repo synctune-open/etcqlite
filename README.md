@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
 ![Status: experimental](https://img.shields.io/badge/status-experimental-orange.svg)
 
-[Docs](docs/README.md) | [Issues](https://github.com/mbianchidev/etcqlite/issues/new/choose) | [Roadmap](docs/implementation-plan.md)
+[Docs](docs/README.md) | [Issues](https://github.com/synctune-open/etcqlite/issues/new/choose) | [Roadmap](docs/implementation-plan.md)
 
 An experimental etcd v3-compatible datastore backed by SQLite, with non-Raft
 clustered mode, native recovery tools and opt-in Porto/sql-not-so-lite
@@ -25,7 +25,7 @@ With Git, Rust >=1.99, Go >=1.26, a C compiler, protoc and Make, use a fresh
 directory and a free loopback port:
 
 ```sh
-git clone https://github.com/mbianchidev/etcqlite.git
+git clone https://github.com/synctune-open/etcqlite.git
 cd etcqlite
 make build
 NODE="$(mktemp -d)/node"

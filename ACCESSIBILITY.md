@@ -16,5 +16,5 @@ verified using synthetic data, not merely claimed by a lint score.
 Contributor checks cover real `--help`, errors, JSON results and documented
 quickstart flows. Human screen-reader behavior and untested terminals remain
 unverified. Report non-security accessibility barriers through the existing
-[issue chooser](https://github.com/mbianchidev/etcqlite/issues/new/choose);
+[issue chooser](https://github.com/synctune-open/etcqlite/issues/new/choose);
 follow [SECURITY.md](SECURITY.md) for private vulnerability reports.

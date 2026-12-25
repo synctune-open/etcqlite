@@ -1,4 +1,4 @@
-module github.com/mbianchidev/etcqlite/tools
+module github.com/synctune-open/etcqlite/tools
 
 go 1.26.0
 

@@ -5,8 +5,8 @@ Start with [installation](docs/installation.md),
 [troubleshooting](docs/troubleshooting.md), and the [docs index](docs/README.md).
 
 For non-security bugs or proposals, search existing
-[issues](https://github.com/mbianchidev/etcqlite/issues), then use the
-[issue chooser](https://github.com/mbianchidev/etcqlite/issues/new/choose).
+[issues](https://github.com/synctune-open/etcqlite/issues), then use the
+[issue chooser](https://github.com/synctune-open/etcqlite/issues/new/choose).
 Provide the commit/version, OS/architecture, exact command and synthetic
 reproduction. This experimental project has no support SLA, community
 chat, paid support or promised response time.
